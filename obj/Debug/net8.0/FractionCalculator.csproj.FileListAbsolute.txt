@@ -1,0 +1,14 @@
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\bin\Debug\net8.0\FractionCalculator.exe
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\bin\Debug\net8.0\FractionCalculator.deps.json
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\bin\Debug\net8.0\FractionCalculator.runtimeconfig.json
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\bin\Debug\net8.0\FractionCalculator.dll
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\bin\Debug\net8.0\FractionCalculator.pdb
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.AssemblyInfoInputs.cache
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.AssemblyInfo.cs
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.dll
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\refint\FractionCalculator.dll
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.pdb
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\FractionCalculator.genruntimeconfig.cache
+C:\Users\Admin\Documents\ChetaDelayu\C#\FractionCalculator\obj\Debug\net8.0\ref\FractionCalculator.dll
